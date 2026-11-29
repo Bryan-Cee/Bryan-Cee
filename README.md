@@ -2,37 +2,45 @@
 
 # Bryce Cee
 
-I build developer tools that make engineers faster and interfaces people enjoy using.
+I build faster developer workflows and thoughtful interfaces, with AI where it helps.
 
-Software Engineer II at Microsoft, based in Nairobi, Kenya. **7+ years building software**, with a focus on developer experience, design and frontend, and practical AI engineering.
+Software Engineer II at Microsoft, based in Nairobi, Kenya. **7+ years building software**, from product interfaces to the tooling behind large-scale engineering teams.
 
-[Portfolio](https://iamcee.com/) | [Writing](https://iamcee.com/blog/) | [LinkedIn](https://www.linkedin.com/in/bryan-cee/) | [Email](mailto:cheruiyotbryan@gmail.com)
+**[Explore my work](https://iamcee.com/)** | **[Discuss a project](mailto:cheruiyotbryan@gmail.com?subject=Project%20inquiry)**
 
-## What I work on
+[Writing](https://iamcee.com/blog/) | [LinkedIn](https://www.linkedin.com/in/bryan-cee/)
 
-- **Developer tools:** CI/CD, monorepo workflows, build reliability, and package publishing.
-- **Design & frontend:** Figma, design systems, accessible React interfaces, and web performance.
-- **AI engineering:** Coding agents, MCP servers, evaluations, and automation with safe fallbacks.
+## What I build
 
-## A few results
+- **Developer tools:** Faster feedback through reliable builds, CI/CD, monorepo workflows, and package publishing.
+- **Design & frontend:** Figma-to-production React interfaces, reusable design systems, accessibility, and performance.
+- **Practical AI:** Coding agents, MCP servers, and workflow automation with evaluations and safe fallbacks.
 
-- Support tooling for a **4,000+ package monorepo** with **1,500+ builds a day**.
-- Reduced a build-gating classification step from **10 minutes to 1** with AI assistance, saving **~200 engineering hours per quarter**.
-- Led a Jest-to-Vitest migration with **~4x faster tests**, helping cut P90 pull-request pipelines by **20 minutes**.
+Good tools and good interfaces have something in common: they get out of your way.
 
-[More work and context](https://iamcee.com/#work).
+## Engineering impact
+
+- **Scale:** Support tooling for a **4,000+ package monorepo** with **1,500+ builds a day**.
+- **AI-assisted workflows:** Reduced a build-gating classification step from **10 minutes to 1**, saving **~200 engineering hours per quarter**.
+- **Faster tests:** Led a Jest-to-Vitest migration with **~4x faster tests in migrated packages**, contributing to a **20-minute reduction in P90 pull-request pipelines**.
+
+[Engineering work and context](https://iamcee.com/#work).
 
 ## Selected projects
 
-- **[Travel FX](https://github.com/Bryan-Cee/travel-fx):** An offline-friendly currency converter built with Expo, React Native, and TypeScript.
-- **[Bryce Skills](https://github.com/Bryan-Cee/bryce-skills):** A Claude Code plugin that generates visual codebase-onboarding guides.
-- **[ts-semver-analyzer](https://github.com/Bryan-Cee/ts-semver-analyzer):** A TypeScript library for breaking-change detection and semantic-version recommendations. In active development.
-- **[Portfolio & blog](https://github.com/Bryan-Cee/Bryan-Cee.github.io):** An Astro site with keyboard-friendly navigation and system-aware light/dark themes.
+- **[Bryce Skills](https://github.com/Bryan-Cee/bryce-skills):** Turn an unfamiliar codebase into a visual onboarding guide with a Claude Code plugin. [Install](https://github.com/Bryan-Cee/bryce-skills#install).
+- **[Travel FX](https://github.com/Bryan-Cee/travel-fx):** Convert currencies with an offline-friendly app built with Expo, React Native, and TypeScript. [Run locally](https://github.com/Bryan-Cee/travel-fx#run-locally).
+- **[ts-semver-analyzer](https://github.com/Bryan-Cee/ts-semver-analyzer):** Detect breaking TypeScript API changes and get semantic-version recommendations. **In active development.** [Usage](https://github.com/Bryan-Cee/ts-semver-analyzer#usage).
+- **[Portfolio & blog](https://github.com/Bryan-Cee/Bryan-Cee.github.io):** Explore the source behind my Astro portfolio, keyboard-friendly navigation, and system-aware themes. [Visit the site](https://iamcee.com/).
 
 **Regular tools:** TypeScript, React/Next.js, Node.js, Figma, Azure, GitHub Actions, Vitest, Playwright, and MCP.
 
 ## Work with me
 
-Open to select freelance projects in design and frontend, build/CI optimization, and AI-assisted workflows.
+Need a polished interface, faster CI, or an AI-assisted workflow? I'm open to select freelance projects.
 
-[Get in touch](mailto:cheruiyotbryan@gmail.com) or explore my [design work](https://iamcee.com/#design).
+**Project inquiries:** [Email me](mailto:cheruiyotbryan@gmail.com?subject=Project%20inquiry) or explore my [design work](https://iamcee.com/#design).
+
+**Engineering background:** [LinkedIn](https://www.linkedin.com/in/bryan-cee/) and [developer-tooling work](https://iamcee.com/#work).
+
+**For developers:** Start with the [projects above](#selected-projects) or my [writing](https://iamcee.com/blog/).
