@@ -26,21 +26,8 @@ Good tools and good interfaces have something in common: they get out of your wa
 
 [Engineering work and context](https://iamcee.com/#work).
 
-## Selected projects
-
-- **[Bryce Skills](https://github.com/Bryan-Cee/bryce-skills):** Turn an unfamiliar codebase into a visual onboarding guide with a Claude Code plugin. [Install](https://github.com/Bryan-Cee/bryce-skills#install).
-- **[Travel FX](https://github.com/Bryan-Cee/travel-fx):** Convert currencies with an offline-friendly app built with Expo, React Native, and TypeScript. [Run locally](https://github.com/Bryan-Cee/travel-fx#run-locally).
-- **[ts-semver-analyzer](https://github.com/Bryan-Cee/ts-semver-analyzer):** Detect breaking TypeScript API changes and get semantic-version recommendations. **In active development.** [Usage](https://github.com/Bryan-Cee/ts-semver-analyzer#usage).
-- **[Portfolio & blog](https://github.com/Bryan-Cee/Bryan-Cee.github.io):** Explore the source behind my Astro portfolio, keyboard-friendly navigation, and system-aware themes. [Visit the site](https://iamcee.com/).
-
-**Regular tools:** TypeScript, React/Next.js, Node.js, Figma, Azure, GitHub Actions, Vitest, Playwright, and MCP.
-
 ## Work with me
 
 Need a polished interface, faster CI, or an AI-assisted workflow? I'm open to select freelance projects.
 
-**Project inquiries:** [Email me](mailto:cheruiyotbryan@gmail.com?subject=Project%20inquiry) or explore my [design work](https://iamcee.com/#design).
-
-**Engineering background:** [LinkedIn](https://www.linkedin.com/in/bryan-cee/) and [developer-tooling work](https://iamcee.com/#work).
-
-**For developers:** Start with the [projects above](#selected-projects) or my [writing](https://iamcee.com/blog/).
+**Project inquiries:** [Email me](mailto:cheruiyotbryan@gmail.com?subject=Project%20inquiry).
